@@ -97,7 +97,7 @@ data_cleaning_chatbot/
 ├── report_generator.py
 ├── requirements.txt
 │
-├── cleaning/
+└── cleaning/
    ├── missing_null_pipeline.py
    ├── outlier_pipeline.py
    ├── invalid_data_pipeline.py
